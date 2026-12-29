@@ -168,7 +168,7 @@ a {
   grid-template-columns: auto 1fr auto;
   align-items: center;
   gap: 24px;
-  padding: 15px clamp(18px, 4vw, 48px);
+  padding: 7px clamp(18px, 4vw, 48px);
   background: rgba(255, 253, 248, 0.96);
   border-bottom: 1px solid var(--line);
   backdrop-filter: blur(18px);
@@ -178,7 +178,7 @@ a {
   display: inline-flex;
   align-items: center;
   gap: 12px;
-  min-width: 230px;
+  width: fit-content;
 }
 
 .brand strong,
@@ -3758,9 +3758,16 @@ body.modal-open {
   gap: 8px;
 }
 
+/* Keep the original JPEG intact and trim the white surround at display time. */
+.brand img,
 .site-footer img {
-  width: 28px;
-  height: 28px;
+  width: 144px;
+  height: auto;
+  clip-path: ellipse(48.83% 46.85% at 50.08% 49.92%);
+}
+
+.site-footer img {
+  width: 132px;
 }
 
 .site-footer p {
@@ -4050,8 +4057,9 @@ body.modal-open {
     min-width: 0;
   }
 
-  .brand small {
-    display: none;
+  .brand img,
+  .site-footer img {
+    width: 120px;
   }
 
   .site-footer {
