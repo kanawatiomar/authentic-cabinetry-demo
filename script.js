@@ -290,10 +290,10 @@ if (serviceMapEl && window.L) {
   ];
 
   const polygon = L.polygon(serviceArea, {
-    color: "#1f4f3a",
+    color: "#303334",
     weight: 3,
     opacity: 0.95,
-    fillColor: "#4f7a5b",
+    fillColor: "#696d6e",
     fillOpacity: 0.16,
   }).addTo(map);
 
