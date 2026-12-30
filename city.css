@@ -1,0 +1,11 @@
+.guide-example ol { padding-left: 1.25em; line-height: 1.55; margin: 20px 0; }
+.guide-example li { padding-left: 6px; margin-bottom: 14px; }
+.guide-example li::marker { color: var(--charcoal); font-weight: bold; }
+.service-guide .portfolio-hero .offer:not(.eyebrow) { font-size: 16px; line-height: 1.55; color: var(--charcoal); margin-top: 18px; font-weight: 600; }
+.service-guide .portfolio-hero h1 { max-width: 16ch; }
+.service-guide .portfolio-hero-image img { object-position: center 52%; }
+.portfolio-hero .credit:not(.eyebrow) { font: 14px/1.5 Arial, sans-serif; color: #454747; margin: 14px 0; }
+.portfolio-hero .portfolio-hero-image { height: auto; }
+@media (max-width: 680px) {
+  .service-guide .portfolio-hero h1 { font-size: 36px; }
+}
